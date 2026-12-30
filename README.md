@@ -28,7 +28,7 @@ desenvolvedor, fundador da [**ARIM TECH**](https://arimtech.com.br) e estudante 
 
 - [**ARIM TECH**](https://arimtech.com.br), fundador. sistemas sob encomenda, sites e consultoria em tecnologia
 - [**Ventrium**](https://ventrium.com.br), dev. front e backend de gestão de performance de vendas, com react e supabase
-- **ÓRIVA**, consultor. crm com whatsapp, instagram, api, automações e ia
+- **[ÓRIVA](https://orivadigital.com.br/)**, consultor. crm com whatsapp, instagram, api, automações e ia
 - [**EasyBeach**](https://easybeach.app), no ar desde 20 de dezembro. 3 mil contas em menos de 10 dias
 
 <br>

@@ -18,7 +18,7 @@ desenvolvedor, fundador da [**ARIM TECH**](https://arimtech.com.br) e estudante 
 
 <a href="https://carlosmirandd.github.io/projetos/#inovaligas"><picture><source media="(prefers-color-scheme: light)" srcset="assets/inovaligas-light.svg"><img src="assets/inovaligas-dark.svg" alt="Inova Ligas: gestão de equipes e competições de inovação." width="415"></picture></a>&nbsp;<a href="https://carlosmirandd.github.io/projetos/#acervif"><picture><source media="(prefers-color-scheme: light)" srcset="assets/acervif-light.svg"><img src="assets/acervif-dark.svg" alt="AcervIF: provas, horários e avisos da engenharia do IFRJ." width="415"></picture></a>
 
-<a href="https://alertabr.arimtech.com.br"><picture><source media="(prefers-color-scheme: light)" srcset="assets/alertabr-light.svg"><img src="assets/alertabr-dark.svg" alt="AlertaBR: alertas do INMET e fogo do INPE, num mapa ao vivo." width="415"></picture></a>&nbsp;<a href="https://carlosmirandd.github.io/projetos/#ifcar"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ifcar-light.svg"><img src="assets/ifcar-dark.svg" alt="IFCar: caronas solidárias para a comunidade do IFRJ." width="415"></picture></a>
+<a href="https://alertabr.arimtech.com.br"><picture><source media="(prefers-color-scheme: light)" srcset="assets/alertabr-light.svg"><img src="assets/alertabr-dark.svg" alt="AlertaBR: tempo, enchentes e fogo em cada cidade do Brasil." width="415"></picture></a>&nbsp;<a href="https://carlosmirandd.github.io/projetos/#ifcar"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ifcar-light.svg"><img src="assets/ifcar-dark.svg" alt="IFCar: caronas solidárias para a comunidade do IFRJ." width="415"></picture></a>
 
 </div>
 
@@ -32,8 +32,6 @@ desenvolvedor, fundador da [**ARIM TECH**](https://arimtech.com.br) e estudante 
 - [**EasyBeach**](https://easybeach.app), no ar desde 20 de dezembro. 3 mil contas em menos de 10 dias
 
 <br>
-
-### meu ano, versão bomberman
 
 <div align="center">
 

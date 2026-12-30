@@ -157,7 +157,7 @@ TILES = [
     ("easybeach", "EasyBeach", "easybeach.webp", ["Como está a praia", "antes de você sair", "de casa. iOS e Android,", "em todo o estado do Rio."], "#0ea5e9", ("dev/easybeach-mac.webp", 372, 66, 620), True),
     ("inovaligas", "Inova Ligas", "inovaligas.webp", ["Gestão de equipes e", "competições de inovação."], "#f97316", ("dev/inovaligas-phone.webp", 107, 176, 200)),
     ("acervif", "AcervIF", "acervif.webp", ["Provas, horários e avisos", "da engenharia do IFRJ."], "#10b981", ("dev/acervif-phone.webp", 92, 176, 232)),
-    ("alertabr", "AlertaBR", "alertabr.webp", ["Alertas do INMET e fogo", "do INPE, num mapa ao vivo."], "#f5a524", ("dev/alertabr-phone.webp", 92, 176, 232)),
+    ("alertabr", "AlertaBR", "alertabr.webp", ["Tempo, enchentes e fogo", "em cada cidade do Brasil."], "#f5a524", ("dev/alertabr-phone.webp", 92, 176, 232)),
     ("ifcar", "IFCar", "ifcar.svg", ["Caronas solidárias para a", "comunidade do IFRJ."], "#22c55e", ("dev/ifcar-phone.webp", 107, 176, 200)),
 ]
 
